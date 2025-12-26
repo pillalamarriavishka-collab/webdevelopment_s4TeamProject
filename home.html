@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Certification Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h1>Certification Tracker</h1>
+    <div class="profile">
+        <span id="profileName"></span>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<div class="form-box">
+    <h2>Add Certification</h2>
+
+    <input id="certName" type="text" placeholder="Certification Name">
+    <input id="provider" type="text" placeholder="Provider">
+    <label>Date Achieved</label>
+    <input id="dateAchieved" type="date">
+    <label>Expiry Date</label>
+    <input id="expiryDate" type="date">
+    <input id="certificateFile" type="file">
+
+    <button onclick="addCertification()">Add</button>
+</div>
+
+<h2 style="text-align:center;">Your Certifications</h2>
+
+<table id="certTable">
+    <tr>
+        <th>Certification</th>
+        <th>Provider</th>
+        <th>Date</th>
+        <th>Expiry</th>
+        <th>Delete</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
